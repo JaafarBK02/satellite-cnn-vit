@@ -151,7 +151,7 @@ Each epoch takes about 14 minutes on a Colab T4, and the free GPU limit stopped 
 
 So I'd say my model **matches** theirs rather than beats it. Training optimizes the triplet loss, not crop accuracy, and accuracy flattens after about 10 epochs. The extra half point can easily come from random differences between two training runs.
 
-**In progress:** a second run that keeps 5,000 triplets aside as a validation set and logs training loss, validation loss and test accuracy every epoch, to check for overfitting. This was suggested during the final presentation.
+**Overfitting check (presentation feedback):** the training loss keeps falling through epoch 21 while test accuracy rises and then plateaus at about 72.8% without dropping, so the model is not overfitting (see `03_evaluate.ipynb` and Section V-E of the report). A second run with 5,000 held-out validation triplets was stopped at epoch 7 by the Colab GPU limit; in those epochs the validation loss stayed close to the training loss. This result is preliminary.
 
 ## How my setup differs from the paper
 
