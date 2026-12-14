@@ -1,0 +1,7 @@
+# Tested in Google Colab (Python 3). All of these are preinstalled on Colab.
+torch
+torchvision
+numpy
+scipy
+scikit-learn
+matplotlib
